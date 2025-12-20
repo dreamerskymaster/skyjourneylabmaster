@@ -1,0 +1,5 @@
+{
+  "name": "Global Flight Path Visualizer",
+  "description": "A high-performance real-time 3D geodesic flight visualization engine built with Three.js and MediaRecorder.",
+  "requestFramePermissions": []
+}
